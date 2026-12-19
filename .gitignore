@@ -3,3 +3,14 @@ node_modules/
 *.zip.sha256
 .DS_Store
 Thumbs.db
+
+# Secrets and signing material: never commit (added by the 2026-12-19 audit)
+# Chrome writes the extension's private signing key as a .pem next to a packed .crx.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crx
+*.pfx
+*.p12
